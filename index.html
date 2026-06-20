@@ -3,19 +3,67 @@
     <head>
         <title>The Dope Site</title>
     </head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <style>
+        .center {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 400px;
+            width: 100%;
+        }
+        *{
+            box-sizing: border-box;
+        }
+        body {
+            font-family: coolvetica, sans-serif;
+        }
+        header {
+            background-color: rgb(255, 255, 255);
+            padding:10p;
+            text-align: center;
+            font-size: 35px;
+            color: white;
+        }
+        nav {
+            float:left;
+            width:10%;
+            height: 100%;
+            background-color: rgb(206, 206, 206);
+            padding: 10px;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        chatterlog {
+            float:center;
+            padding: 10px;
+            width: 70;
+            background-color: #f1f1f1;
+        }
+        section::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+        footer {
+            background-color: #59747D;
+            padding: 10px;
+            text-align: center;
+            color: white;
+        }
+        @media (max-width: 600px) {
+            nav, article {
+                width: 100%;
+                height: auto;
+            }
+        }
         .content{
             margin: auto;
             max-width: 600px;
             text-align: center;
-        }
-        .image-container{
-            margin: 0 auto;
-            text-align: center;
-            border-style:groove;
-            border-color:royalblue;
-            height: 399px;
-            width: 400px;
         }
         div.ex1 {
             background-color:gainsboro;
@@ -30,16 +78,31 @@
         }
     </style>
     <body>
-        <div class="content">
-        <h1><img src="https://i.im.ge/QM6lNJG/dopenet.gif" alt="The Dope Site"></h1>
-
-        <div class="text-overflow-center">
-        <div class="ex1">
-        <div class="image-container">
-        <p>This is the dopest site on the net. <br> maybe you can tolerate the heat!!</p>
+        <header>
+            <h1><img src="https://i.im.ge/QM6iD4X/DOPE_._NET_banner_ps_ver_2.png" alt="DOPE . NET Banner Ps Ver 2"></h1>
+        </header>
+        <div class="enter">
+        <chatterlog>
+            <div class="text-overflow-center">
+            <div class="ex1">
+            <h1>DOPE . NET <br> [CHATTERLOG]</h1>
+            <p>This is the dopest site on the net. <br> maybe you can tolerate the heat!!</p>
         <a href="https://www.twitch.tv/imestrn">Follow The Dopest on TWITCH</a>
        <img src="https://i.im.ge/QMwJiq0/Zamber_tongue_out-t900.webp" alt="Zamber Tongue Out">
-        </div>
-        </div>
+            </div>
+       </div>
+    </chatterlog>
+    <section>
+        <nav>
+            <p>[DOPE-NAVIGATION]</p>
+            <ul>
+                <li><a href="https://www.twitch.tv/imestrn">TWITCH</a></li>
+                <li><a href="https://github.com/eeestrn">GITHUB</a></li>
+            </ul>
+        </nav>
+    </section>
+    <footer>
+        <p>DOPE . NET|DOPE . NET|DOPE . NET|DOPE . NET</p>
+    </footer>
     </body>
 </html>
