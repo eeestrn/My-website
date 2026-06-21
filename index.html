@@ -27,8 +27,9 @@
             color: white;
         }
         nav {
-            float:left;
-            width:10%;
+            float: left;
+            width:20%;
+            min-height: 400px;
             height: 100%;
             background-color: rgb(206, 206, 206);
             padding: 10px;
@@ -38,7 +39,8 @@
             padding: 0;
         }
         chatterlog {
-            float:center;
+            float:right;
+            height: 100%;
             padding: 10px;
             width: 70;
             background-color: #f1f1f1;
@@ -50,9 +52,12 @@
         }
         footer {
             background-color: #59747D;
+            width: 100%;
+            min-height: 50px;
             padding: 10px;
             text-align: center;
             color: white;
+            line-height: 50px;
         }
         @media (max-width: 600px) {
             nav, article {
@@ -73,11 +78,20 @@
         }
         .text-overflow-center {
             display: flex;
-            justify-content: center;
+            justify-content: right;
             align-items: center;
         }
+
+        #wrapper-div {
+            width: 45%;
+            background-image: url(https://i.im.ge/QM6icUc/360_F_134115811_zDBMdIni0jDuAMVpFsovAK9H3xUcrTMg.jpg);
+            margin: auto;
+            background-color: #f1f1f1;
+        } 
     </style>
     <body>
+
+    <div id="wrapper-div">
         <header>
             <h1><img src="https://i.im.ge/QM6iD4X/DOPE_._NET_banner_ps_ver_2.png" alt="DOPE . NET Banner Ps Ver 2"></h1>
         </header>
